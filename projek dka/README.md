@@ -11,11 +11,6 @@
 | scikit-learn | KNN, StandardScaler, GridSearchCV, metrik evaluasi |
 | openpyxl | Membaca berkas `.xlsx` |
 
-Install semua sekaligus:
-
-```bash
-pip install -r requirements.txt
-```
 
 ## File yang dibutuhkan
 
